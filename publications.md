@@ -105,7 +105,7 @@ Kim, Chang, *Feng*, Bedmutha, Poursoltan, Cao, Wellsjo, Floyd, Luo, Zhu, Boussin
 **Adaptive auditing of AI systems with anytime-valid guarantees**<br />
 Zhou<sup>\*</sup>, Vossler<sup>\*</sup>, Sivaraman, Mai and *Feng*<br />
 *Adv. Neural Inf. Process. Syst.*, 2026<br />
-[\[paper\]](https://arxiv.org/abs/2605.07002)[\[code\]](https://github.com/jjfenglab/safe-adaptive-testing)[\[demo\]](project_adaptive_auditing.html) ***Stellar Abstract Award at STAI-X***<br />
+[\[paper\]](https://arxiv.org/abs/2605.07002)[\[code\]](https://github.com/jjfenglab/safe-adaptive-testing)[\[poster\]](poster_adaptive_auditing.pdf)[\[demo\]](project_adaptive_auditing.html) ***Stellar Abstract Award at STAI-X***<br />
 <span class="pub-tag pub-cat-methods">Methods</span><span class="pub-tag pub-topic">Evaluation & auditing</span><span class="pub-tag pub-topic">LLMs & generative AI</span>
 </div>
 

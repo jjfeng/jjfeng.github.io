@@ -45,6 +45,7 @@ POSTER_DICT = {
     "bayesian concept bottleneck models with llm priors": "poster_bc_llm.pdf",
     "human-ai co-design for clinical prediction models": "poster_hachi.pdf",
     "llms judging llms: a simplex perspective": "poster_llm_judge_simplex.pdf",
+    "adaptive auditing of ai systems with anytime-valid guarantees": "poster_adaptive_auditing.pdf",
 }
 PROJECT_DICT = {
     "adaptive auditing of ai systems with anytime-valid guarantees": "project_adaptive_auditing.html",
