@@ -6,9 +6,9 @@ title: Joining
 We're always seeking talented AI engineers and post-doctoral researchers to join our research team.
 If you are interested, please reach out! Females and underrepresented groups are particularly encouraged to apply.
 
-# AI engineer for the PROSPECT Team
+# AI engineer/researcher for the PROSPECT Team
 
-Our team serves as the data science arm of the [PROSPECT lab](https://zsfg-prospect.github.io/), which is the digital innovation team at Zuckerberg San Francisco General Hospital. The mission of PROSPECT is to improve health outcomes and equity in vulnerable and underserved populations through the application of novel technologies and digital tools. Our team is looking for an AI engineer to join our team, who will help research, architect, implement, and scale AI technologies at the hospital. The PROSPECT team is highly interdisciplinary, with experts spanning medicine, AI/ML, statistics, and clinical informatics.
+Our team serves as the data science arm of the [PROSPECT lab](https://zsfg-prospect.github.io/), which is the digital innovation team at Zuckerberg San Francisco General Hospital. The mission of PROSPECT is to improve health outcomes and equity in vulnerable and underserved populations through the application of novel technologies and digital tools. Our team is looking for an AI engineer/researcher to join our team, who will help research, architect, implement, and scale AI technologies at the hospital. The PROSPECT team is highly interdisciplinary, with experts spanning medicine, AI/ML, statistics, and clinical informatics.
 
 ## Primary Responsibilities
 Responsibilities include:
