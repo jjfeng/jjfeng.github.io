@@ -101,6 +101,14 @@ Kim, Chang, *Feng*, Bedmutha, Poursoltan, Cao, Wellsjo, Floyd, Luo, Zhu, Boussin
 
 ## 2026
 
+<div class="publication" data-categories="applied" data-topics="eval interp prediction" markdown="1">
+**A statistical human-in-the-loop framework for diagnosing and addressing performance drift of clinical AI models**<br />
+Elia, Singh, Bishara, Holt, Zhou, Hong and *Feng*<br />
+*arXiv [cs.AI]*, 2026<br />
+[\[paper\]](https://arxiv.org/abs/2612.34935)<br />
+<span class="pub-tag pub-cat-applied">Applied</span><span class="pub-tag pub-topic">Evaluation & auditing</span><span class="pub-tag pub-topic">Interpretability</span><span class="pub-tag pub-topic">Clinical prediction models</span>
+</div>
+
 <div class="publication" data-categories="methods" data-topics="eval llm" markdown="1">
 **Adaptive auditing of AI systems with anytime-valid guarantees**<br />
 Zhou<sup>\*</sup>, Vossler<sup>\*</sup>, Sivaraman, Mai and *Feng*<br />
