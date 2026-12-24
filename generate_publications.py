@@ -74,6 +74,7 @@ TOPIC_LABELS = {
 }
 # Keyed by bibtex ID: (categories, topics)
 TAG_DICT = {
+    "Shi2026-xt": (["methods"], ["causal", "monitor", "llm"]),
     "Feng2019-nw": (["methods"], ["hdml", "interp"]),
     "Zou2025-iq": (["methods"], ["causal"]),
     "Vossler2026-ew": (["applied"], ["prospect", "llm"]),

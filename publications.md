@@ -101,6 +101,13 @@ Elia, Singh, Bishara, Holt, Zhou, Hong and *Feng*<br />
 <span class="pub-tag pub-cat-applied">Applied</span><span class="pub-tag pub-topic">Evaluation & auditing</span><span class="pub-tag pub-topic">Interpretability</span><span class="pub-tag pub-topic">Clinical prediction models</span>
 </div>
 
+<div class="publication" data-categories="methods" data-topics="causal monitor llm" markdown="1">
+**Post-deployment causal monitoring of healthcare AI**<br />
+Shi, *Feng*, Xia, Garcia-Agundez, Chen, Hong, Long, Tchetgen and Branford<br />
+[\[arXiv\]](https://arxiv.org/abs/2612.32890v1)<br />
+<span class="pub-tag pub-cat-methods">Methods</span><span class="pub-tag pub-topic">Causal inference</span><span class="pub-tag pub-topic">Monitoring & updating</span><span class="pub-tag pub-topic">LLMs & generative AI</span>
+</div>
+
 </div>
 
 
